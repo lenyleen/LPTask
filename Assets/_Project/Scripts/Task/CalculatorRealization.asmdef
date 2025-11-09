@@ -1,0 +1,29 @@
+{
+    "name": "Lenyk.CalculatorRealization",
+    "rootNamespace": "Lenyk.CalculatorRealization",
+    "references": [
+        "Lenyk.Calculator",
+        "Lenyk.AssetsProvider",
+        "Lenyk.DataLoader",
+        "Lenyk.ScrollRectHandle",
+        "Lenyk.PopUps",
+        "UniRx",
+        "UniTask",
+        "UnityEngine.UI",
+        "Unity.Addressables",
+        "Zenject",
+        "Unity.TextMeshPro",
+        "Unity.ResourceManager",
+        "UniTask.Addressables",
+        "DOTween.Modules"
+    ],
+    "includePlatforms": [],
+    "excludePlatforms": [],
+    "allowUnsafeCode": false,
+    "overrideReferences": false,
+    "precompiledReferences": ["Assets/_Project/Plugins/DOTween/DOTween.dll" ],
+    "autoReferenced": true,
+    "defineConstraints": [],
+    "versionDefines": [],
+    "noEngineReferences": false
+}

@@ -1,0 +1,6 @@
+{
+	"name": "Lenyk.DataLoader",
+	"references": [
+		"UniTask"
+	]
+}

@@ -1,0 +1,9 @@
+{
+  "name": "Lenyk.AssetsProvider",
+  "references": [
+    "UniTask",
+    "Unity.Addressables",
+    "Unity.ResourceManager",
+    "UniTask.Addressables"
+  ]
+}

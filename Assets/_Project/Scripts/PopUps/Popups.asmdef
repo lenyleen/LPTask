@@ -1,0 +1,7 @@
+{
+  "name": "Lenyk.PopUps",
+  "references": [
+    "UniTask",
+    "UniRx"
+  ]
+}

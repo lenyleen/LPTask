@@ -1,0 +1,7 @@
+{
+  "name": "Lenyk.ScrollRectHandle",
+    "references": [
+        "UnityEngine.UI",
+        "UniTask"
+    ]
+}

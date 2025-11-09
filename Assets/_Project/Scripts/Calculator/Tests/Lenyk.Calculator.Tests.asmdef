@@ -1,0 +1,4 @@
+﻿{
+  "name": "Lenyk.Calculator.Tests",
+  "references": ["Lenyk.Calculator"]
+}
